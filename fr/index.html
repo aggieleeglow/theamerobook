@@ -33,7 +33,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/style.css?v=2">
 
   <!-- JSON-LD: Book Schema -->
   <script type="application/ld+json">
@@ -192,7 +192,7 @@
             </div>
           </div>
           <div class="hero-img">
-            <img src="/images/the-amero-book-cover-standing.png" alt="The Amero: Digital Bridge to the Fintech Future - Book Cover" width="720" height="1280">
+            <picture><source srcset="/images/the-amero-book-cover-portrait.webp" type="image/webp"><img class="book-cover" src="/images/the-amero-book-cover-portrait.jpg" alt="The Amero: Digital Bridge to the Fintech Future - Book Cover" width="960" height="1200" fetchpriority="high"></picture>
           </div>
         </div>
       </div>
@@ -276,7 +276,7 @@
 
     <!-- L'autrice -->
     <section class="section">
-      <div class="wrap">
+      <div class="wrap"><div class="home-author"><div class="home-author-photo"><picture><source srcset="/images/che-sun-lee-author.webp" type="image/webp"><img src="/images/che-sun-lee-author-720.png" alt="Che-Sun Lee, autrice de The Amero" width="720" height="960" loading="lazy" decoding="async"></picture></div><div class="home-author-text">
         <span class="kicker">&Agrave; propos de l&rsquo;autrice</span>
         <h2>Che-Sun Lee</h2>
         <p>Che-Sun Lee est strat&egrave;ge, autrice, entrepreneure sociale et militante de l&rsquo;&eacute;ducation blockchain, sp&eacute;cialis&eacute;e dans la finance num&eacute;rique, la confiance mon&eacute;taire et l&rsquo;avenir des syst&egrave;mes &eacute;conomiques. Son travail explore l&rsquo;intersection de la finance internationale, de la technologie, des politiques publiques et de la transformation &eacute;conomique.</p>
@@ -284,6 +284,7 @@
         <div style="margin-top:1.2rem">
           <a href="/fr/autrice-che-sun-lee/" class="btn btn--outline" style="color:var(--navy);border-color:var(--navy)">Lire la biographie compl&egrave;te</a>
         </div>
+        </div></div>
       </div>
     </section>
 
@@ -427,6 +428,6 @@
     </div>
   </footer>
 
-  <script src="/js/main.js"></script>
+  <script src="/js/main.js?v=2"></script>
 </body>
 </html>
